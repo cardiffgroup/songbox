@@ -18,18 +18,18 @@ along the bottom). The twist is that the tape writes its own songs.
 Ten songs the board's brain chip wrote and sang, start to finish, each from one request. Each runs two and a half to three minutes.
 The light show is the reels playing along to that song.
 
-| Style | The request | First sound | Song | Light show |
-|---|---|---|---|---|
-| Rock | A rock song about chasing a crazy dream | 4 min 57 s | [rock.mp3](songs/rock.mp3) | [rock.mp4](shows/rock.mp4) |
-| Ballad | A ballad about waiting up for someone to come home | 4 min 13 s | [ballad.mp3](songs/ballad.mp3) | [ballad.mp4](shows/ballad.mp4) |
-| Country | A country western song about an old truck that still runs | 4 min 5 s | [country.mp3](songs/country.mp3) | [country.mp4](shows/country.mp4) |
-| Reggae | A reggae song about a slow Sunday morning | 4 min 1 s | [reggae.mp3](songs/reggae.mp3) | [reggae.mp4](shows/reggae.mp4) |
-| Hip hop | A hip hop song about building something from nothing | 7 min 32 s | [hip-hop.mp3](songs/hip-hop.mp3) | [hip-hop.mp4](shows/hip-hop.mp4) |
-| Folk | A cheerful singer-songwriter folk song in the style of Raffi, like Baby Beluga, about a little otter in the sea | 3 min 54 s | [folk.mp3](songs/folk.mp3) | [folk.mp4](shows/folk.mp4) |
-| Rap | A rap song about cruising through the city at night | 4 min 38 s | [rap.mp3](songs/rap.mp3) | [rap.mp4](shows/rap.mp4) |
-| Punk | A punk song about skipping work and going to the beach | 4 min 46 s | [punk.mp3](songs/punk.mp3) | [punk.mp4](shows/punk.mp4) |
-| Pop | A Spice Girls, boy band style pop song about the first day of summer | 5 min 22 s | [pop.mp3](songs/pop.mp3) | [pop.mp4](shows/pop.mp4) |
-| Soul | A Motown soul song about dancing in the kitchen with someone you love | 6 min 35 s | [soul.mp3](songs/soul.mp3) | [soul.mp4](shows/soul.mp4) |
+| Style | The request | Song | Light show |
+|---|---|---|---|
+| Rock | A rock song about chasing a crazy dream | [rock.mp3](songs/rock.mp3) | [rock.mp4](shows/rock.mp4) |
+| Ballad | A ballad about waiting up for someone to come home | [ballad.mp3](songs/ballad.mp3) | [ballad.mp4](shows/ballad.mp4) |
+| Country | A country western song about an old truck that still runs | [country.mp3](songs/country.mp3) | [country.mp4](shows/country.mp4) |
+| Reggae | A reggae song about a slow Sunday morning | [reggae.mp3](songs/reggae.mp3) | [reggae.mp4](shows/reggae.mp4) |
+| Hip hop | A hip hop song about building something from nothing | [hip-hop.mp3](songs/hip-hop.mp3) | [hip-hop.mp4](shows/hip-hop.mp4) |
+| Folk | A cheerful singer-songwriter folk song in the style of Raffi, like Baby Beluga, about a little otter in the sea | [folk.mp3](songs/folk.mp3) | [folk.mp4](shows/folk.mp4) |
+| Rap | A rap song about cruising through the city at night | [rap.mp3](songs/rap.mp3) | [rap.mp4](shows/rap.mp4) |
+| Punk | A punk song about skipping work and going to the beach | [punk.mp3](songs/punk.mp3) | [punk.mp4](shows/punk.mp4) |
+| Pop | A Spice Girls, boy band style pop song about the first day of summer | [pop.mp3](songs/pop.mp3) | [pop.mp4](shows/pop.mp4) |
+| Soul | A Motown soul song about dancing in the kitchen with someone you love | [soul.mp3](songs/soul.mp3) | [soul.mp4](shows/soul.mp4) |
 
 ## What's on the board
 
@@ -134,7 +134,7 @@ for significantly less: **under $30 per device**.
 ## What is proven
 
 - **The song software runs on this chip.** The board's brain, the Rockchip RV1126B, on a development board, writes and sings a
-  whole song from a request. The ten songs in `songs/` were made that way; the table above gives each one's time to first sound.
+  whole song from a request. The ten songs in `songs/` were made that way.
 - **The request can be spoken.** The same chip turned a recorded spoken request into text and made the ballad in `songs/` from it.
 - **The board files pass.** Design check 0 errors, the schematic matches the board net for net, every part has an LCSC number and a
   checked placement, and the board meets PCBWay's published 6-layer design rules.
