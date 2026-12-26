@@ -123,7 +123,7 @@ for significantly less: **under $30 per device**.
 
 ## Built with AI
 
-Songbox was designed by Drew of The Cardiff Group with Claude (Anthropic) as the engineer at the keyboard: parts research, the schematic
+Songbox was designed by Drew of The Cardiff Group and built with Claude (Anthropic). Claude did the hands-on work: parts research, the schematic
 and pin plan, placement, routing every layer (with an open-source autorouter plus guarded scripts that keep a change only if the
 design check improves and the memory routing stays where Rockchip's template put it), the art, the renders, and this README.
 Every decision about what the device is came from Drew.
