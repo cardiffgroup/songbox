@@ -1,0 +1,5 @@
+(fp_lib_table (version 7)
+  (lib (name "ampak")(type "KiCad")(uri "${KIPRJMOD}/lib/ampak.pretty")(options "")(descr ""))
+  (lib (name "msk")(type "KiCad")(uri "${KIPRJMOD}/lib/msk.pretty")(options "")(descr ""))
+  (lib (name "song-device")(type "KiCad")(uri "${KIPRJMOD}/lib/song-device.pretty")(options "")(descr ""))
+)
