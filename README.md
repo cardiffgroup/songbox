@@ -76,7 +76,7 @@ The back side is where the battery, the speaker and the memory card plug in:
 | Folder | What |
 |---|---|
 | `kicad/` | the board (`.kicad_pcb`, `.kicad_pro`), the schematic, and the project's footprint and 3D-model libraries |
-| `fab/` | gerbers + drill, the stack-up table, and the parts list and placement file in PCBWay's layout (`BOM-PCBWay.csv`, `centroid-PCBWay.csv`) and in JLCPCB's (`BOM.csv`, `CPL.csv`) |
+| `fab/` | gerbers + drill (one zip), the stack-up table, and the parts list and placement file in PCBWay's layout (`BOM-PCBWay.csv`, `centroid-PCBWay.csv`) |
 | `docs/` | the schematic as a PDF |
 | `images/` | renders |
 | `songs/` | ten songs made on the board's brain chip |
@@ -91,25 +91,8 @@ The back side is where the battery, the speaker and the memory card plug in:
 The board:
 
 - 6 layers, 1.6 mm, 1 oz copper on every layer, ENIG. Top to bottom: parts and signals, ground, signals, ground, power, parts and signals.
-- **Stack-up:** one 1080 prepreg sheet (0.08 mm) under each outer layer. It matches the dielectric of the Rockchip memory template
-  (50 Ω at 4.5 mil). The same table is in `fab/STACKUP.md` and inside the board file.
-
-  | Layer | Carries | Material | Thickness (mm) | Dk |
-  |---|---|---|---|---|
-  |  | solder mask |  | 0.018 | 3.8 |
-  | F.Cu | parts + signals | 1 oz copper | 0.035 |  |
-  |  | prepreg | 1080 x1 (RC68%) | 0.08 | 4.2 |
-  | In1.Cu | ground plane | 1 oz copper | 0.035 |  |
-  |  | core | FR-4 core | 0.43 | 4.6 |
-  | In2.Cu | signals + ground fill | 1 oz copper | 0.035 |  |
-  |  | prepreg | 7628 x2 | 0.33 | 4.74 |
-  | In3.Cu | ground plane | 1 oz copper | 0.035 |  |
-  |  | core | FR-4 core | 0.43 | 4.6 |
-  | In4.Cu | power planes | 1 oz copper | 0.035 |  |
-  |  | prepreg | 1080 x1 (RC68%) | 0.08 | 4.2 |
-  | B.Cu | parts + signals | 1 oz copper | 0.035 |  |
-  |  | solder mask |  | 0.018 | 3.8 |
-  | | | **Total** | **1.60** | |
+- **Stack-up:** one 1080 prepreg sheet (0.08 mm) under each outer layer, matching the Rockchip memory template (50 Ω at 4.5 mil).
+  The full table is in `fab/STACKUP.md` and inside the board file.
 
 - Smallest features: 0.1 mm tracks and gaps. The smallest via is a 0.4 mm pad with a 0.2 mm hole, and no hole on the board is
   under 0.2 mm. Every drilled hole is at least 0.2 mm from other copper. No HDI process, no small-hole option and no via filling needed.
@@ -129,7 +112,6 @@ for significantly less: **under $30 per device**.
 - **Order settings:** 6 layers, 1.6 mm, 1 oz inner and outer copper, minimum track and spacing 4/4 mil, minimum hole 0.2 mm, ENIG,
   green mask, white silkscreen, vias covered by the solder mask, no via filling, custom stack-up as in
   `fab/STACKUP.md`, assembly on both sides.
-- **JLCPCB:** `fab/BOM.csv` and `fab/CPL.csv` are in JLCPCB's layout, with the angles already corrected to its library footprints.
 
 ## What is proven
 
@@ -138,10 +120,6 @@ for significantly less: **under $30 per device**.
 - **The request can be spoken.** The same chip turned a recorded spoken request into text and made the ballad in `songs/` from it.
 - **The board files pass.** Design check 0 errors, the schematic matches the board net for net, every part has an LCSC number and a
   checked placement, and the board meets PCBWay's published 6-layer design rules.
-
-## Cost
-
-Sourced for significantly less than a fab's instant quote: **under $30 per device**.
 
 ## Built with AI
 
