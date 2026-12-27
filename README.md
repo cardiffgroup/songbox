@@ -106,8 +106,7 @@ The board:
 
 ### Ordering at PCBWay
 
-A fab's instant quote for a few assembled prototypes comes out far higher than the device costs to build. We have sourced it
-for significantly less: **under $30 per device**.
+Cost: **under $30 per device**.
 
 - **Files are ready for PCBWay as they are.** `fab/BOM-PCBWay.csv` has one line per part, with the maker's part number and the
   LCSC number. `fab/centroid-PCBWay.csv` has every placement.
@@ -115,10 +114,10 @@ for significantly less: **under $30 per device**.
   green mask, white silkscreen, vias covered by the solder mask, no via filling, custom stack-up as in
   `fab/STACKUP.md`, assembly on both sides.
 
-## What is proven
+## What works
 
-- **The song software runs on this chip.** The board's brain, the Rockchip RV1126B, on a development board, writes and sings a
-  whole song from a request. The ten songs in `songs/` were made that way.
+- **The song software runs on Songbox's exact chip.** The ten songs in `songs/` were made on a development board built around the
+  same Rockchip RV1126B that is Songbox's brain: the same chip, writing and singing a whole song from one request.
 - **The request can be spoken.** The same chip turned a recorded spoken request into text and made the ballad in `songs/` from it.
 - **The board files pass.** Design check 0 errors, the schematic matches the board net for net, every part has an LCSC number and a
   checked placement, and the board meets PCBWay's published 6-layer design rules.
