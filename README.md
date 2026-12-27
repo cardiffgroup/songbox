@@ -106,7 +106,7 @@ The board:
 
 ### Ordering at PCBWay
 
-Cost: **under $30 per device**.
+Per-unit cost: **under $30 per device**, not counting one-time setup fees.
 
 - **Files are ready for PCBWay as they are.** `fab/BOM-PCBWay.csv` has one line per part, with the maker's part number and the
   LCSC number. `fab/centroid-PCBWay.csv` has every placement.
