@@ -8,7 +8,7 @@ Hold **REC**, say what you want ("a ballad about waiting up for someone to come 
 then it sings you an original song: words, tune and voice, made on the board itself. No Wi-Fi, no account, no cloud.
 Play it on the built-in speaker or send it to any Bluetooth speaker or headphones.
 
-This is the world's first offline music generation device.
+This is the world's first offline music generation handheld.
 
 The retro part is a 90s tape recorder: the whole board is a cassette (100 x 63.5 mm, label strip "A / 60", two reels, deck keys
 along the bottom). The twist is that the tape writes its own songs.
