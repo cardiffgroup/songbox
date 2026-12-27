@@ -4,7 +4,7 @@
 	(generator_version "10.99")
 	(uuid "cae820cc-0854-4f67-b7c9-ba73aba62129")
 	(paper "A2")
-	(title_block (title "Memory: two 1 GB DDR3 chips (2 GB), VREF and ZQ") (date "2026-12-21") (rev "1.01.05") (company "Song device (Drew)") (comment 1 "Generated from the board file by sch_build.py: every label is the board's own net name.") (comment 2 "Labels with the same name are connected, on any sheet.") (comment 3 "Brain + memory section: Rockchip RV1126/RV1109 DDR3P216SD4 reference layout (github.com/cnchens)."))
+	(title_block (title "Memory: two 1 GB DDR3 chips (2 GB), VREF and ZQ") (date "2026-12-21") (rev "1.01.05") (company "Songbox, The Cardiff Group") (comment 1 "Generated from the board file by sch_build.py: every label is the board's own net name.") (comment 2 "Labels with the same name are connected, on any sheet.") (comment 3 "Brain + memory section: Rockchip RV1126/RV1109 DDR3P216SD4 reference layout (github.com/cnchens)."))
 	(lib_symbols
 		(symbol "Connector:TestPoint"
 			(pin_numbers

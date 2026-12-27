@@ -4,7 +4,7 @@
 	(generator_version "10.99")
 	(uuid "1a40701b-b48b-40c0-bf55-0003348ef8f1")
 	(paper "A1")
-	(title_block (title "Card, keys, reel lights and their 5 V supply, test pads") (date "2026-12-21") (rev "1.01.05") (company "Song device (Drew)") (comment 1 "Generated from the board file by sch_build.py: every label is the board's own net name.") (comment 2 "Labels with the same name are connected, on any sheet.") (comment 3 "Brain + memory section: Rockchip RV1126/RV1109 DDR3P216SD4 reference layout (github.com/cnchens)."))
+	(title_block (title "Card, keys, reel lights and their 5 V supply, test pads") (date "2026-12-21") (rev "1.01.05") (company "Songbox, The Cardiff Group") (comment 1 "Generated from the board file by sch_build.py: every label is the board's own net name.") (comment 2 "Labels with the same name are connected, on any sheet.") (comment 3 "Brain + memory section: Rockchip RV1126/RV1109 DDR3P216SD4 reference layout (github.com/cnchens)."))
 	(lib_symbols
 		(symbol "Connector:TestPoint"
 			(pin_numbers
